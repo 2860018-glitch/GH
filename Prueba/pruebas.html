@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pruebas CSS</title>
+    <style>
+       
+        .negrita{
+            color:black;
+            font-weight: bold;
+        }
+         .rojo{
+            color: red;
+        }
+        .a:hover{
+            background-color:rgb(165, 236, 161);
+            text-decoration:overline;
+        }
+        a:visited{
+            background-image:url()
+        }
+        .input:focus{
+            border: 10px solid rgb(145, 145, 222);
+        }
+        p::first-letter{
+            font-size:4em;
+        }
+        li.menu{
+            display: inline-block;
+            margin-right: 300px;
+        }   
+        
+        .h1-link{
+            font-family: 'Dosis', sans-serif;
+        }
+        ul.barra-navegacion{
+            list-style-image: url("imagen.png");
+            margin:10px;
+            background-color: rgb(205, 108, 108);
+
+        }
+    </style>
+</head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap" rel="stylesheet">
+<body>
+    <h1 class="h1-link">Pruebas CSS</h1>
+    <ul>
+        <li class="li menu"><a href="#google.com">google</a></li>
+        <li class="li menu"><a href="#geminis">Geminis</a></li>
+        <li class="li menu"><a href="#cancer">Cancer</a></li>
+    </ul>
+    <p class="negrita y rojo">Este texto es rojo y negrita</p>
+    <a href="#">Este es un enlace</a>
+    </br>
+    </br>
+    <form action="" method="post" enctype="multipart/form-data">
+        <label for="fecha">Fecha:</label>
+        <input type="date" name="fecha" id="fecha">
+        <label for="correo">Correo:</label>
+        <input type="email" name="correo" id="correo">
+    </form>
+
+    <div style="height:200px; border: 1px solid black;">
+        <div style="height: 50vh; border: 1px solid red"></div>
+    </div>
+
+<ul class="ul.barra-navegacion">
+    <li>Imagen</a></li>
+</ul>
+
+</body>
+</html>

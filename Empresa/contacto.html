@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+</head>
+<style>
+    .table{
+        border-radius: 10;
+        color: aliceblue;
+        background-color: rgb(255, 255, 255);
+    } 
+    .body{
+        background-color: aqua;
+    }
+    .h1{
+        text-align: center;
+    }
+</style>
+<body class="body">
+    <table class="table" border="1">
+        <td><a href="index.html">Inicio</td>
+        <td><a href="equipo.html">Equipo</a></td> 
+        <td><a href="contacto.html">Contacto</a></td> 
+        <td><a href="ubicacion.html">Ubicación</a></td> 
+        <td><a href="catalogo.html">Catálogo</a></td> 
+    </table>
+    <h1 class="h1"> Contacto</h1>
+</br>
+   <fieldset>
+    <legend>Contacto</legend>
+    <label for="fname">Nombre:</label>
+    <input type="text" id="fname" name="firstname">
+    </br>
+    </br>
+    <laber for="text">Correo:</laber>
+    <input type="text" id="text">
+   </br>
+    </br>
+   <label for="select">Temas:</label>
+    <select nombre="lenguaje" id="opciones">
+        <option value="compras">Compras</option>
+        <option value="ventas">Ventas</option>
+        <option value="otros">Otros</option>
+   </select>
+   </fieldset>
+    
+    <input type="submit" value="Enviar">
+</body>
+</html>
